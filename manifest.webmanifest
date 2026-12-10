@@ -1,0 +1,16 @@
+{
+  "name": "MEE 자가평가 작성도구",
+  "short_name": "MEE 자가평가",
+  "description": "보호지역 관리효과성평가(MEE) 자가평가지를 쓰는 도구. 쓴 내용은 이 기기에만 저장됩니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#2f6f5e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512m.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
